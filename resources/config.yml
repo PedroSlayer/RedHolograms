@@ -1,0 +1,23 @@
+# ==============================================================================
+# RedHolograms - Configuração Principal
+# ==============================================================================
+
+settings:
+  # Frequência do loop global de animações em ticks (2 ticks = 10 atualizações/s com interpolação fluida do cliente)
+  animation-tick-interval: 2
+  # Valores padrão ao criar um novo holograma
+  default-billboard: CENTER
+  default-alignment: CENTER
+  default-scale: 1.0
+  default-shadow: true
+  default-see-through: false
+  default-background: "transparent"
+  default-line-width: 240
+  default-view-range: 1.0
+  default-interpolation-ticks: 3
+  # Distância máxima (blocos) para exibir partículas decorativas nos hologramas
+  particle-view-distance: 40.0
+
+messages:
+  no-permission: "<#E22C27>Você não tem permissão para usar este comando.</#E22C27>"
+  reloaded: "<#2DCA70>Configuração e hologramas do RedHolograms recarregados!</#2DCA70>"

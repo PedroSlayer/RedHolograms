@@ -1,0 +1,17 @@
+name: RedHolograms
+version: 1.0.0
+main: com.rednetwork.holograms.RedHologramsPlugin
+api-version: "1.21"
+description: Hologramas modernos com TextDisplay e efeitos animados configuráveis (pulsar, girar, flutuar, quicar, gradientes, partículas e mais).
+author: Red Network
+
+commands:
+  redholograms:
+    description: Gerencia hologramas e efeitos do RedHolograms
+    aliases: [rh, rholo, holo]
+    permission: redholograms.admin
+
+permissions:
+  redholograms.admin:
+    description: Permite criar, editar, animar e remover hologramas
+    default: op
